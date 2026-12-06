@@ -171,4 +171,5 @@ form.addEventListener('submit',function(e){
 });
 
 D.mats.sort(function(a,b){return (a.app?0:1)-(b.app?0:1)});renderMats();renderChips();renderRes();updateProg();
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').catch(function(){})}
 })();
