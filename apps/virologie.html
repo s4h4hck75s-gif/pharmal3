@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Virologie & Infectiologie — L3 Pharmacie</title>
 <style>
 :root{
@@ -173,6 +173,29 @@ ol{margin:.2em 0 .9em;padding-left:1.3em}
 figure{margin:14px 0;text-align:center}figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
 figcaption{font-size:.8rem;color:var(--ink2);margin-top:5px}
 td span,th span{white-space:normal}
+</style>
+<!--gbr-ipad-->
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="PharmaL3">
+<meta name="theme-color" content="#0f766e"><meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="manifest" href="../manifest.webmanifest">
+<style>
+html{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+button,.btn,.nav,.tab,.item,[onclick],label,summary{touch-action:manipulation}
+@supports(height:100dvh){#app{min-height:100dvh}#side{height:100dvh}}
+#side{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+#main{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+#burger{top:calc(10px + env(safe-area-inset-top));left:calc(10px + env(safe-area-inset-left))}
+@media(max-width:860px){#main{padding-top:calc(64px + env(safe-area-inset-top))}}
+.gbr-back{bottom:calc(14px + env(safe-area-inset-bottom))!important;left:calc(14px + env(safe-area-inset-left))!important;-webkit-backdrop-filter:blur(8px)}
+.toast{bottom:calc(18px + env(safe-area-inset-bottom))}
+@media(pointer:coarse){
+input,textarea,select{font-size:16px!important}
+.btn{min-height:44px}.btn.sm{min-height:40px}.nav{min-height:44px}
+.tab{min-height:44px;display:inline-flex;align-items:center}
+.cloze input{min-height:42px}.gbr-back{min-height:44px}
+.item,.opt,.choice{min-height:44px}
+}
 </style>
 </head>
 <body>
@@ -685,5 +708,6 @@ function vStats(){
 
 render();
 </script>
-<style>.gbr-back{position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(15,23,42,.92);color:#fff!important;font:600 13px/1 system-ui,-apple-system,Segoe UI,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.25);backdrop-filter:blur(8px);transition:transform .2s}.gbr-back:hover{transform:translateY(-2px)}@media print{.gbr-back{display:none}}</style><a class="gbr-back" href="../index.html#matieres" title="Retour au site">← Retour au site</a></body>
+<style>.gbr-back{position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(15,23,42,.92);color:#fff!important;font:600 13px/1 system-ui,-apple-system,Segoe UI,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.25);backdrop-filter:blur(8px);transition:transform .2s}.gbr-back:hover{transform:translateY(-2px)}@media print{.gbr-back{display:none}}</style><a class="gbr-back" href="../index.html#matieres" title="Retour au site">← Retour au site</a><script>/*gbr-ipad*/try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}</script>
+</body>
 </html>
